@@ -1,0 +1,2 @@
+// TODO: animated text component
+
